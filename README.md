@@ -1,2 +1,2 @@
-# Botthecrypto.github.io
+# FlavorVault.github.io
 Project Website
