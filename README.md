@@ -1,2 +1,2 @@
-# FlavorVault.github.io
+# flavorvault.github.io
 Project Website
